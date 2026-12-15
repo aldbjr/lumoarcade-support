@@ -1,0 +1,71 @@
+:root{font:110%/1.58 ui-rounded,"Avenir Next","Trebuchet MS",system-ui,sans-serif;color:#193450;background:#fff9ed;--teal:#026568;--paper:#fff9ed}
+*{box-sizing:border-box}
+html{scroll-padding-top:1.6rem}
+body,h1,h2,h3,p{margin:0}
+a{color:var(--teal);text-underline-offset:.2em;text-decoration-thickness:1.5px}
+a:focus-visible,summary:focus-visible{outline:4px solid #d73956;outline-offset:5px}
+.wrap{width:min(1140px,91%);margin:auto}
+header{background:#fffdf6}
+nav,nav div,footer .wrap,footer div div{display:flex;align-items:center;justify-content:space-between;gap:1.6rem;flex-wrap:wrap}
+nav{min-height:84px;font-weight:800}
+nav img{display:block;width:113px;margin:.45rem 0}
+nav a{text-decoration:none;color:#193450}
+nav a:hover,footer a:hover{text-decoration:underline}
+.lang{border:2px solid #d3e6e3;border-radius:20px;padding:3px 14px;font-size:.88rem}
+header:after{content:"";display:block;height:4px;background:#1934500b}
+.hero{background:#a3f4f1 url(art/sky.webp) center bottom/cover no-repeat;position:relative;overflow:hidden}
+.hero:after{content:"";height:30px;position:absolute;inset:auto 0 -1px;background:radial-gradient(ellipse at 50% 100%,var(--paper) 69%,transparent 71%) center / 100px 100%}
+.hero .wrap{display:grid;grid-template-columns:52% 48%;align-items:center;padding:clamp(46px,6vw,92px) 0 clamp(80px,8vw,130px);position:relative}
+h1,h2,h3,summary,.action{font-weight:900;line-height:1.09;letter-spacing:-.043em;text-wrap:balance}
+h1{font-size:clamp(2.4rem,5.75vw,4.7rem);line-height:1.03}
+.hero p{font-size:clamp(1rem,1.5vw,1.18rem);max-width:31rem;margin-top:1.2rem;font-weight:600}
+.badge{display:inline-flex;align-items:center;background:#fff9e9;padding:.33rem 1rem .33rem .56rem;border-radius:36px;font-size:.86rem;font-weight:800;gap:.45rem;margin-bottom:1.1rem}
+.badge img{width:24px}
+.pilot{width:104%;filter:drop-shadow(0 1.15rem 1rem #17406228);transform:rotate(-5deg);pointer-events:none}
+.action{background:#096063;color:white;display:inline-block;text-decoration:none;padding:1rem 1.38rem;border-radius:1.7rem;margin-top:1.5rem;box-shadow:0 5px 0 #064348;letter-spacing:-.015em}
+.action:hover{transform:translateY(-2px)}
+h2{font-size:clamp(1.75rem,4vw,2.7rem);margin-bottom:1rem}
+h3{font-size:1.26rem;margin:.5rem 0}
+.games{text-align:center;padding:3.2rem 0 4rem}
+.games>p{max-width:42rem;margin:auto}
+.islands{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;margin-top:1rem}
+.islands img,.extra img{width:88%;height:clamp(135px,17vw,212px);object-fit:contain;filter:drop-shadow(0 12px 10px #76391a16)}
+.extra{display:flex;align-items:center;max-width:53rem;gap:1.1rem;margin:2.6rem auto 0;background:#ffe8c8;padding:1rem 1.4rem;border-radius:2rem;text-align:left}
+.extra img{width:15%;height:auto}
+.help{background:#e2f5ee;padding:3.8rem 0 4.5rem}
+.help .wrap{display:grid;grid-template-columns:35% 1fr;gap:6%}
+details{border-bottom:1px solid #a6cfc4}
+summary{cursor:pointer;line-height:1.4;letter-spacing:-.015em;padding:1.2rem 1.6rem 1.2rem 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:4px;color:var(--teal);font-size:1.35rem;top:1rem}
+details[open] summary:after{content:"−"}
+details p{padding:0 0 1.3rem}
+.doc{max-width:46rem;padding:3rem 0 4rem;overflow-wrap:anywhere}
+.doc h1{font-size:clamp(1.9rem,5vw,3rem);margin-bottom:1rem}
+.doc h2{font-size:1.36rem;margin:1.9rem 0 .65rem}
+.doc p+p{margin-top:1rem}
+footer{padding:2rem 0;font-size:.87rem;font-weight:650}
+@media(max-width:850px){
+  .islands{grid-template-columns:repeat(2,1fr)}
+  .help .wrap{display:block}
+  .help details:first-child{margin-top:1.7rem}
+  .hero .wrap{grid-template-columns:56% 44%}
+  nav,nav div,footer .wrap,footer div div{gap:1rem}
+}
+@media(max-width:650px){
+  nav{font-size:.89rem;min-height:68px}
+  nav img{width:84px}
+  nav div{gap:.7rem}
+  .lang{padding:3px 9px}
+  .hero .wrap{display:flex;text-align:center;flex-direction:column;padding:2rem 0 3.2rem}
+  .hero p{margin:1rem auto 0}
+  .pilot{width:78%;max-height:225px;object-fit:contain;margin-top:1.5rem}
+  h1{font-size:clamp(2rem,10vw,3rem)}
+  h3{font-size:1.12rem}
+  .extra{flex-wrap:wrap;justify-content:center;text-align:center}
+  .extra img{width:30%;order:-1}
+  .islands{gap:1.4rem .8rem;font-size:.9rem}
+  .games,.help{padding:2.5rem 0}
+  .action{margin-top:1rem}
+}
+@media(max-width:370px){nav img{width:69px}nav,nav div{gap:.5rem}.islands{grid-template-columns:1fr}}
